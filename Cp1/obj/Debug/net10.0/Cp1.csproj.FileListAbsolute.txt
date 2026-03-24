@@ -1,0 +1,14 @@
+C:\Users\leoex\source\repos\Cp1\Cp1\bin\Debug\net10.0\Cp1.exe
+C:\Users\leoex\source\repos\Cp1\Cp1\bin\Debug\net10.0\Cp1.deps.json
+C:\Users\leoex\source\repos\Cp1\Cp1\bin\Debug\net10.0\Cp1.runtimeconfig.json
+C:\Users\leoex\source\repos\Cp1\Cp1\bin\Debug\net10.0\Cp1.dll
+C:\Users\leoex\source\repos\Cp1\Cp1\bin\Debug\net10.0\Cp1.pdb
+C:\Users\leoex\source\repos\Cp1\Cp1\obj\Debug\net10.0\Cp1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\leoex\source\repos\Cp1\Cp1\obj\Debug\net10.0\Cp1.AssemblyInfoInputs.cache
+C:\Users\leoex\source\repos\Cp1\Cp1\obj\Debug\net10.0\Cp1.AssemblyInfo.cs
+C:\Users\leoex\source\repos\Cp1\Cp1\obj\Debug\net10.0\Cp1.csproj.CoreCompileInputs.cache
+C:\Users\leoex\source\repos\Cp1\Cp1\obj\Debug\net10.0\Cp1.dll
+C:\Users\leoex\source\repos\Cp1\Cp1\obj\Debug\net10.0\refint\Cp1.dll
+C:\Users\leoex\source\repos\Cp1\Cp1\obj\Debug\net10.0\Cp1.pdb
+C:\Users\leoex\source\repos\Cp1\Cp1\obj\Debug\net10.0\Cp1.genruntimeconfig.cache
+C:\Users\leoex\source\repos\Cp1\Cp1\obj\Debug\net10.0\ref\Cp1.dll
